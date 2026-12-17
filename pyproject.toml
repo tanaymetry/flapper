@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flapper"
+version = "0.1.0"
+description = "Computer-vision Flappy Bird bot for https://flappybird.io/ using Playwright, OpenCV, and NumPy"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "playwright>=1.48.0",
+    "opencv-python>=4.10.0",
+    "numpy>=1.26.0",
+    "mss>=9.0.0",
+]
+
+[project.scripts]
+flapper = "flapper.main:main"
+flapper-gui = "flapper.gui:main"
